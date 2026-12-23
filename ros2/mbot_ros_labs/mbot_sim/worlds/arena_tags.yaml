@@ -1,0 +1,12 @@
+# AprilTags for the arena world (Event 2 patrol). Coordinates are in the world
+# frame: (0, 0) = START, x to the right, y up the drawing. yaw_deg is the direction
+# the tag faces. Tags on a wall sit 1 cm out from its centre line. "box" puts the
+# tag on a crate of that size, which is added as an obstacle.
+# IDs are deliberately not in spatial order, so the patrol has to cross the arena.
+family: tagCustom48h12
+size: 0.090                 # real tags: 90 mm outer (the 18 mm inner tags are not simulated)
+tags:
+  - {id: 1, x: 2.125, y: 0.793, yaw_deg: 180}          # right room, east wall, facing west
+  - {id: 2, x: -0.295, y: 1.220, yaw_deg: 0}           # left pocket (between short walls), facing east
+  - {id: 3, x: 1.525, y: 2.125, yaw_deg: -90}          # right room, top wall, facing south
+  - {id: 4, x: 0.805, y: 1.708, yaw_deg: 180, box: 0.10}  # crate against the centre wall, facing west

@@ -1,0 +1,25 @@
+# Local builds and caches
+**/build/
+**/install/
+**/log/
+**/logs/
+**/__pycache__/
+**/.pytest_cache/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw recordings and local configuration
+*.mcap
+*.db3
+*.bag
+*.uf2
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+recorded_tags.yaml

@@ -1,0 +1,9 @@
+[submodule "ros2/mbot_ros2_ws/camera_ros"]
+	path = ros2/mbot_ros2_ws/camera_ros
+	url = https://github.com/christianrauch/camera_ros.git
+[submodule "ros2/mbot_ros2_ws/sllidar_ros2"]
+	path = ros2/mbot_ros2_ws/sllidar_ros2
+	url = https://github.com/Slamtec/sllidar_ros2.git
+[submodule "servo/lib/DynamixelSDK"]
+	path = servo/lib/DynamixelSDK
+	url = https://github.com/ROBOTIS-GIT/DynamixelSDK.git

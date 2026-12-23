@@ -1,0 +1,18 @@
+# Event 3 (warehouse) crates for the arena world, read off the competition drawing.
+# World frame: (0, 0) = START (centre of the bottom-left cell), x right, y up the drawing,
+# 0.61 m grid. yaw_deg = outward normal of one forkable face (the odd-tag faces are at
+# yaw_deg and yaw_deg + 180; the even-tag faces at +-90).
+# Green crates sit in the left pockets (G_back is behind G_front in the top-left pocket:
+# its only reachable forkable face looks at G_front). Red crates are in the right half.
+# Which pair is where is not given by the drawing; this is one arbitrary assignment
+# (shuffle_pairs:=true in the sim reshuffles it).
+crate_size: 0.10
+crates:
+  - {name: G_back,  pair: 3, color: green, x: -0.122, y: 1.946, yaw_deg: -45}
+  - {name: G_front, pair: 1, color: green, x:  0.040, y: 1.739, yaw_deg: 45}
+  - {name: G_mid,   pair: 4, color: green, x: -0.060, y: 1.220, yaw_deg: 0}
+  - {name: G_low,   pair: 2, color: green, x: -0.098, y: 0.744, yaw_deg: -45}
+  - {name: R_top_l, pair: 2, color: red,   x:  1.159, y: 1.903, yaw_deg: 0}
+  - {name: R_top_r, pair: 4, color: red,   x:  1.891, y: 1.903, yaw_deg: 0}
+  - {name: R_mid_l, pair: 1, color: red,   x:  1.037, y: 1.226, yaw_deg: 0}
+  - {name: R_mid_r, pair: 3, color: red,   x:  2.013, y: 1.226, yaw_deg: 0}

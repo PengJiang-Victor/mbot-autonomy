@@ -1,0 +1,11 @@
+{
+  "/estimated_pose": {
+    "format": "table/csv@single_file",
+    "path": "./csv_output",
+    "subfolder": "",
+    "naming": "estimated_pose"
+  },
+  "__global__": {
+    "cpu_percentage": 80.0
+  }
+}

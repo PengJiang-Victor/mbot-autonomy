@@ -1,0 +1,13 @@
+# Event 1 SPEED run: RTR controller limits for controller_node.
+#   ros2 run mbot_nav controller_node --ros-args -p use_localization:=true \
+#     --params-file $(ros2 pkg prefix mbot_nav)/share/mbot_nav/config/controller_fast.yaml
+# Values start at the code defaults (include/controllers/rtr_controller.hpp); tune from here.
+# They can also be changed live: ros2 param set /controller_node rtr.max_lin_vel 0.3
+controller_node:
+  ros__parameters:
+    rtr:
+      max_lin_vel: 0.5      # m/s    cap on forward speed
+      max_ang_vel: 2.0      # rad/s  cap on turn rate
+      max_lin_accel: 0.5    # m/s^2  ramp-up limit while driving
+      max_lin_decel: 2.0    # m/s^2  ramp-down limit (slow-down + brake)
+      plan_lin_decel: 0.4   # m/s^2  decel assumed when planning the stop at a waypoint

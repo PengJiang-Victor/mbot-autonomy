@@ -1,0 +1,28 @@
+# Event 1 SPEED run with the Pure Pursuit controller: drives the waypoints as one path
+# without stopping at the corners (it rounds them, passing ~2.5 cm inside each one),
+# stops at the last waypoint and turns to face +x.
+#   ros2 run mbot_nav controller_node --ros-args -p use_localization:=true \
+#     --params-file $(ros2 pkg prefix mbot_nav)/share/mbot_nav/config/controller_fast_pp.yaml
+# Simulated (tools/controller_sim): ~25 s for the Event 1 path vs ~42 s with RTR fast.
+# Values are the code defaults (include/controllers/pure_pursuit_controller.hpp).
+# They can also be changed live: ros2 param set /controller_node pp.max_ang_vel 2.5
+controller_node:
+  ros__parameters:
+    controller: pure_pursuit
+    pp:
+      max_lin_vel: 0.5      # m/s    cap on forward speed (straights)
+      max_ang_vel: 2.0      # rad/s  cap on turn rate: sets the corner speed. 3.0 -> ~18.5 s,
+                            #        but corners are missed by ~5.5 cm instead of ~2.5
+      max_lin_accel: 0.5    # m/s^2  ramp-up limit
+      max_lin_decel: 2.0    # m/s^2  ramp-down limit (also the final brake)
+      plan_lin_decel: 0.4   # m/s^2  slow-down planned before corners and the goal.
+                            #        0.8 -> ~24 s, corners missed by ~4.5 cm
+      lookahead_min: 0.10   # m      lookahead at corner speed: smaller = closer to the
+                            #        waypoints but slower round the corners
+      lookahead_max: 0.30   # m      lookahead at full speed
+      lookahead_time: 0.6   # s      lookahead = this * speed (0.4 oscillated in sim)
+      max_lat_accel: 1.0    # m/s^2  sideways acceleration allowed in a curve
+      max_wheel_vel: 0.6    # m/s    cap on the outer wheel (speed + 0.085 m * turn rate)
+      goal_tol: 0.02        # m      stop within this of the last waypoint
+      heading_tol: 0.05     # rad    final heading tolerance
+      latency: 0.15         # s      pose predicted ahead by this (motor + pose delay); 0 = off
