@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/abd99155-d795-4d6a-be22-70124ddd111c
-
 # MBot Autonomous Navigation
 
 ROS 2 autonomy stack for a differential-drive MBot, developed by Team 8 in the University of Michigan ROB 550 BotLab. The project spans wheel control on a Raspberry Pi Pico and SLAM, localization, planning, and exploration on a Raspberry Pi 5.
@@ -12,9 +8,7 @@ ROS 2 autonomy stack for a differential-drive MBot, developed by Team 8 in the U
 
 This 2:15 clip shows the MBot performing the task.
 
-<video controls preload="metadata" width="720" src="results/mbot-task-demonstration.mp4"></video>
-
-[Open the demonstration video (MP4)](results/mbot-task-demonstration.mp4)
+https://github.com/user-attachments/assets/abd99155-d795-4d6a-be22-70124ddd111c
 
 ## What the robot does
 
