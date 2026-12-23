@@ -4,6 +4,14 @@ ROS 2 autonomy stack for a differential-drive MBot, developed by Team 8 in the U
 
 ![Occupancy maps from the same ROS bag, with gyrodometry-based mapping on the left and particle-filter SLAM on the right](results/mapping-comparison.png)
 
+## Task Demonstration
+
+This 2:15 clip shows the MBot performing the task.
+
+<video controls preload="metadata" width="720" src="results/mbot-task-demonstration.mp4"></video>
+
+[Open the demonstration video (MP4)](results/mbot-task-demonstration.mp4)
+
 ## What the robot does
 
 - **Controls motion.** Calibrated feedforward and PID track wheel speed. Encoder and IMU measurements provide gyrodometry for waypoint following.
